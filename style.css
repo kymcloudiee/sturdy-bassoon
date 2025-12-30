@@ -1,0 +1,38 @@
+.portal {
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  /* Float animation */
+  animation: float 4s ease-in-out infinite alternate;
+}
+
+.portal:hover {
+  transform: scale(1.1) rotate(-2deg);
+  box-shadow: 0 0 25px rgba(255,255,255,0.7);
+  background: rgba(255,255,255,0.3);
+}
+
+/* Float animation keyframes */
+@keyframes float {
+  0%   { transform: translateY(0px); }
+  50%  { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Optional: stagger animation for each portal */
+.portal:nth-child(1) { animation-delay: 0s; }
+.portal:nth-child(2) { animation-delay: 0.2s; }
+.portal:nth-child(3) { animation-delay: 0.4s; }
+.portal:nth-child(4) { animation-delay: 0.6s; }
+.portal:nth-child(5) { animation-delay: 0.8s; }
+.portal:nth-child(6) { animation-delay: 1s; }
+.portal:nth-child(7) { animation-delay: 1.2s; }
+.portal:nth-child(8) { animation-delay: 1.4s; }
